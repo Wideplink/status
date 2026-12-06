@@ -5,16 +5,16 @@
     "icon": "https://wideplink.com/favicon.ico",
     "slug": "wideplink-website",
     "status": "up",
-    "uptime": "93.48%",
+    "uptime": "93.49%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 317,
-    "timeDay": 237,
-    "timeWeek": 268,
-    "timeMonth": 359,
-    "timeYear": 292,
+    "timeDay": 167,
+    "timeWeek": 258,
+    "timeMonth": 354,
+    "timeYear": 291,
     "dailyMinutesDown": {
       "2026-01-27": 18,
       "2026-04-30": 99
@@ -50,9 +50,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 100,
-    "timeDay": 59,
+    "timeDay": 45,
     "timeWeek": 66,
-    "timeMonth": 80,
+    "timeMonth": 79,
     "timeYear": 87,
     "dailyMinutesDown": {}
   },
@@ -68,10 +68,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 574,
-    "timeDay": 560,
-    "timeWeek": 581,
-    "timeMonth": 597,
-    "timeYear": 565,
+    "timeDay": 658,
+    "timeWeek": 621,
+    "timeMonth": 596,
+    "timeYear": 566,
     "dailyMinutesDown": {}
   },
   {
@@ -86,10 +86,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 582,
-    "timeDay": 693,
-    "timeWeek": 688,
-    "timeMonth": 672,
-    "timeYear": 577,
+    "timeDay": 810,
+    "timeWeek": 748,
+    "timeMonth": 669,
+    "timeYear": 578,
     "dailyMinutesDown": {}
   }
 ]
